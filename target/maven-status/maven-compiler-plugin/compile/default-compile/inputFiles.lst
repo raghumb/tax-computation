@@ -1,0 +1,13 @@
+/app/src/main/java/com/taxapp/model/TaxResponse.java
+/app/src/main/java/com/taxapp/model/Customer.java
+/app/src/main/java/com/taxapp/model/TaxRequest.java
+/app/src/main/java/com/taxapp/TaxCalculatorApplication.java
+/app/src/main/java/com/taxapp/model/ExportAlert.java
+/app/src/main/java/com/taxapp/model/Payment.java
+/app/src/main/java/com/taxapp/model/GeneralAlert.java
+/app/src/main/java/com/taxapp/model/StateTaxRebateAlert.java
+/app/src/main/java/com/taxapp/controller/TaxController.java
+/app/src/main/java/com/taxapp/model/TaxRule.java
+/app/src/main/java/com/taxapp/model/Product.java
+/app/src/main/java/com/taxapp/service/TaxService.java
+/app/src/main/java/com/taxapp/repository/TaxRuleRepository.java
